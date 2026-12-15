@@ -1,0 +1,9 @@
+models/
+*.gguf
+llama.cpp/
+llama.cpp_new/
+node_modules/
+dist/
+.env
+.env.*
+!.env.example

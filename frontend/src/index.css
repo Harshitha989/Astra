@@ -1,0 +1,112 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-astra: #9b7cff;
+  --color-astra-dark: #171521;
+  --font-sans: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #0b0a10;
+  color: #f5f3ff;
+}
+
+button,
+textarea,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #9b7cff55;
+}
+
+/* Markdown formatting */
+
+.markdown-content p {
+  margin-bottom: 12px;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  color: #fff;
+  font-weight: 600;
+  margin: 18px 0 10px;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  margin: 10px 0 14px 22px;
+}
+
+.markdown-content ul {
+  list-style: disc;
+}
+
+.markdown-content ol {
+  list-style: decimal;
+}
+
+.markdown-content li {
+  padding: 3px 0;
+}
+
+.markdown-content pre {
+  overflow-x: auto;
+  margin: 14px 0;
+  padding: 16px;
+  border: 1px solid #ffffff12;
+  border-radius: 12px;
+  background: #111019;
+}
+
+.markdown-content code {
+  color: #c4aaff;
+  font-family: Consolas, monospace;
+}
+
+.markdown-content :not(pre) > code {
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: #ffffff10;
+}
+
+.markdown-content blockquote {
+  margin: 12px 0;
+  border-left: 3px solid #9b7cff;
+  padding-left: 14px;
+  color: #aaa3bb;
+}
+
+.markdown-content table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 14px 0;
+}
+
+.markdown-content th,
+.markdown-content td {
+  border: 1px solid #ffffff20;
+  padding: 9px 12px;
+  text-align: left;
+}
